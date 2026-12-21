@@ -279,11 +279,9 @@ Training saves model checkpoints to `Phase_2_Model_Training/checkpoints/`. `TODO
 - **IMDB**: Long-form movie reviews labeled positive or negative.
 - **SST-2**: Short movie-review phrases from the Stanford Sentiment Treebank, labeled positive or negative.
 
-Training on both datasets gives the model exposure to long reviews and short, informal phrases.
+Training on both datasets exposes the model to long reviews and short, informal phrases.
 
-`TODO: add dataset sizes after the train/validation/test split, and where the data is stored or how to download it.`
-
----
+`TODO: add the number of training, validation, and test examples from the split in data_preprocessing.py`
 
 ## Evaluation
 
